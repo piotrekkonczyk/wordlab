@@ -1,6 +1,6 @@
 # Wordlab
 
-## TODO
+## TODOS
 
 1. Makefile
 2. Defining data structures
